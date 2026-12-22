@@ -115,6 +115,13 @@ table{width:100%;border-collapse:collapse;background:var(--card);font-size:15px;
 th,td{padding:16px 18px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 thead th{background:var(--navy);color:#fff;font-weight:600;font-size:13.5px;letter-spacing:.06em}
 td.k{font-family:var(--serif);color:var(--navy);font-weight:600;width:30%}
+.kj4 td.k{width:17%}.kj4 td,.kj4 th{padding:14px 14px;font-size:14.5px}
+.tblwrap{overflow-x:auto}.tblwrap table{min-width:640px}
+.flow4{display:flex;align-items:stretch;gap:8px;margin-top:28px}
+.flow4 div{flex:1;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:4px;padding:14px 14px 16px;font-size:14.5px;line-height:1.6;color:var(--navy);font-weight:600}
+.flow4 b{display:block;font-family:var(--serif);color:var(--gold);font-size:20px;line-height:1.2;margin-bottom:4px}
+.flow4 i{align-self:center;color:var(--gold);font-style:normal}
+@media(max-width:720px){.flow4{flex-direction:column}.flow4 i{transform:rotate(90deg)}}
 td small{display:block;color:var(--sub);font-size:13px;line-height:1.7;margin-top:2px}
 .sys td.k{width:22%}
 
@@ -317,13 +324,45 @@ footer dd{margin:0}
       <tr><td class="k">3段目<br>資産と承継の相談</td><td>財産の一覧、自社株、不動産、相続。同じ資料から同じ品質の試算が出せるようになると、場合分けの試算をその場でお見せする相談ができます。<small>このパッケージには含まれません。</small></td></tr>
     </tbody>
   </table>
-  <h3 style="margin-top:44px">AIに任せること、人が確かめること</h3>
+  <h3 style="margin-top:44px">これまで／AIを使うと／人がすること</h3>
   <p class="lead" style="margin-top:8px">どの段でも、分け方は同じです。AIは下書きと突き合わせ、人は判断と最後の確認を受け持ちます。</p>
+  <div class="tblwrap"><table class="kj4" style="margin-top:18px">
+    <thead><tr><th>仕事</th><th>これまで</th><th>AIを使うと</th><th>人がすること</th></tr></thead>
+    <tbody>
+      <tr><td class="k">資料の回収</td><td>届いた資料を1件ずつ開き、足りないものを思い出して依頼する</td><td>届いた資料を、必要な資料の一覧と見比べ、足りない分だけの依頼文を下書きする</td><td>依頼文を読んで、送る</td></tr>
+      <tr><td class="k">入力</td><td>通帳・請求書・領収書を見ながら、1件ずつ打つ</td><td>仕訳ルールと過去の仕訳をもとに、仕訳の候補を一覧にする。迷ったものは、最後にまとめて見せる</td><td>迷った数件を判断し、「よい」と言った行だけ取り込ませる</td></tr>
+      <tr><td class="k">通帳と帳簿の<br>照らし合わせ</td><td>残高が合うまで、行を目で追う</td><td>1行ずつ照らし合わせ、一致・保留・通帳だけにある・帳簿だけにある、に分ける</td><td>保留と、合わない行だけを、資料で確かめる</td></tr>
+      <tr><td class="k">チェック</td><td>人によって、見るところが違う</td><td>事務所の手順書の項目を、全部、順に見て、気になる点を一覧にする</td><td>指摘を採るかどうかを決め、顧問先に確かめる</td></tr>
+      <tr><td class="k">社長への報告</td><td>試算表を渡して、口頭で説明する</td><td>数字の動きと、その出どころを添えた、提案書の下書きを作る</td><td>助言の中身を決め、社長に話す</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 style="margin-top:44px">AIは、経理のここでまちがえます。だから、この順で進めます</h3>
+  <p class="lead" style="margin-top:8px">AIのまちがいは、「よく考えて」と頼んでも防げません。防ぐのは、進め方の決まりです。このパッケージのガイドと指示文集には、はじめから次の決まりを入れてあります。</p>
+  <table style="margin-top:18px">
+    <thead><tr><th>AIがまちがえやすいこと</th><th>ガイドに入れてある決まり</th></tr></thead>
+    <tbody>
+      <tr><td class="k">資料にない数字を、もっともらしく埋める</td><td>数字には、どの資料のどこから取ったかを添える。<small>分からないところは、埋めずに空けておく。</small></td></tr>
+      <tr><td class="k">同じ日・同じ金額の入金を、並んだ順に当てる</td><td>決めきれないものは「保留」にする。<small>資料を足してから、決め直す。</small></td></tr>
+      <tr><td class="k">残高が合ったので、終わりにする</td><td>残高と、1件ずつの結び付きを、別々に確かめる。<small>検算は、読み直しではなく、別の計算で行う。</small></td></tr>
+      <tr><td class="k">終わっていないのに「できました」と言う</td><td>件数・合計・残高・確かめられなかったことを、毎回、報告させる。<small>まちがえた所は記録に残し、事務所の決まりに足していく。</small></td></tr>
+    </tbody>
+  </table>
+
+  <div class="flow4">
+    <div><b>1</b>AIが案を作る</div><i>→</i>
+    <div><b>2</b>人が確かめる</div><i>→</i>
+    <div><b>3</b>「よい」と言ったものだけ登録する</div><i>→</i>
+    <div><b>4</b>まちがいは、決まりに足す</div>
+  </div>
+  <p class="note" style="margin-top:14px">AIが作ったものは、必ず税理士が確かめてから使います（日本税理士会連合会のガイドラインの考え方に沿っています）。はじめての業務は、締めが済んだ月の、1社・1口座・1か月で試し、人が確かめる時間を入れた合計と、まちがいの数を数えてから、続けるかどうかを決めます。</p>
+
+  <h3 style="margin-top:44px">楽にならないこと、できないこと</h3>
   <table style="margin-top:18px">
     <tbody>
-      <tr><td class="k">AIに任せること</td><td>資料の読み取りと整理、仕訳や一覧の下書き、前月・前年との突き合わせ、説明文や提案書の下書き。</td></tr>
-      <tr><td class="k">人が確かめること</td><td>税務の判断、数字の検算、顧問先ごとの事情の反映、外に出す前の最後の確認。<small>AIが作ったものは、必ず税理士が確かめてから使います。</small></td></tr>
-      <tr><td class="k">できないこともあります</td><td>取引のデータから、そのまま正しい試算表ができあがるわけではありません。資料の不足や、顧問先ごとの決まりは、人が補う前提で進めます。</td></tr>
+      <tr><td class="k">確かめる手間は、残ります</td><td>AIの出したものを、読まずに通すことはできません。人が見るところを、全件から「迷った数件」へ減らす、という進め方です。</td></tr>
+      <tr><td class="k">税務の判断は、税理士のまま</td><td>AIは、事実と確かめたい点を並べるところまでです。結論は書かせません。</td></tr>
+      <tr><td class="k">資料が届かなければ、早くなりません</td><td>取引のデータから、そのまま正しい試算表ができあがるわけではありません。資料の不足や、顧問先ごとの決まりは、人が補う前提で進めます。</td></tr>
     </tbody>
   </table>
 </div></section>
